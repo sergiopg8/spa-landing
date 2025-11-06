@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GlowQueen - Spa & Beauty</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Estilos básicos para que se vea similar a la imagen que mostraste */
+
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #e8f5f7;
+      color: #0e3a40;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .left-section {
+      flex: 1 1 400px;
+    }
+
+    .left-section h1 {
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+      font-weight: 900;
+    }
+
+    .left-section p {
+      font-size: 1rem;
+      margin-bottom: 2rem;
+      color: #4b5b61;
+    }
+
+    .btn-primary {
+      background-color: #00b39f;
+      color: white;
+      border: none;
+      padding: 0.75rem 2rem;
+      font-weight: 700;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin-right: 1rem;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      background-color: #00977f;
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: #00b39f;
+      border: 2px solid #00b39f;
+      padding: 0.75rem 2rem;
+      font-weight: 700;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-outline:hover {
+      background-color: #00b39f;
+      color: white;
+    }
+
+    .features {
+      margin-top: 3rem;
+      display: flex;
+      flex-direction: row; /* horizontal */
+      gap: 2rem;
+      justify-content: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .feature-item img {
+      width: 48px;
+      height: 48px;
+      background-color: white;
+      border-radius: 50%;
+      padding: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .feature-text strong {
+      font-weight: 900;
+      margin-right: 0.3rem;
+    }
+
+    .right-section {
+      flex: 1 1 350px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+      position: relative;
+    }
+
+    .right-section img {
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .testimonial {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      background-color: white;
+      padding: 1rem 1.25rem;
+      border-radius: 12px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      font-size: 0.9rem;
+      max-width: 300px;
+      color: #333;
+      line-height: 1.4;
+    }
+
+    .testimonial strong {
+      font-weight: 700;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.9rem;
+      color: #8b8b8b;
+      background-color: #f6fbfb;
+      margin-top: 4rem;
+    }
+
+    @media (max-width: 800px) {
+      .container {
+        flex-direction: column;
+      }
+      .right-section {
+        position: static;
+      }
+      .testimonial {
+        position: static;
+        max-width: 100%;
+        margin-top: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="left-section">
+      <h1>Recupera la belleza y el<br>brillo natural de tu piel</h1>
+      <p>Te ofrecemos una amplia variedad de tratamientos desde la cabeza hasta los pies, con los mejores productos, tecnología avanzada y precios accesibles.</p>
+      <div>
+        <a href="#" class="btn-primary">Reservar ahora</a>
+        <a href="#" class="btn-outline">Ver video</a>
+      </div>
+
+      <div class="features">
+        <div class="feature-item">
+          <img src="https://cdn-icons-png.flaticon.com/512/2966/2966327.png" alt="Tratamientos especiales" />
+          <div class="feature-text"><strong>15+</strong> Tratamientos especiales</div>
+        </div>
+        <div class="feature-item">
+          <img src="https://cdn-icons-png.flaticon.com/512/4322/4322991.png" alt="Terapeutas profesionales" />
+          <div class="feature-text"><strong>25+</strong> Terapeutas profesionales</div>
+        </div>
+        <div class="feature-item">
+          <img src="https://cdn-icons-png.flaticon.com/512/706/706164.png" alt="Fórmula herbal natural" />
+          <div class="feature-text"><strong>100%</strong> Fórmula herbal natural</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="right-section">
+      <img src="https://pixabay.com/get/g866b4d08858869eee09bbd7beeb4c2ef6d8d245d7768c027c055e89a48c8991133faafa177bf0bb1d9f5b7fad8d6e9c78_640.jpg" alt="Mujer disfrutando un tratamiento en spa" />
+      <blockquote class="testimonial">
+        “Tengo una cita regular en GlowQueen. Siempre me ofrecen el mejor servicio y tratamientos que mantienen mi piel saludable y hermosa.”<br>
+        <strong>- Sophia Princeton</strong>
+      </blockquote>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 GlowQueen. Todos los derechos reservados.
+  </footer>
+</body>
+</html>
